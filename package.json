@@ -1,0 +1,10 @@
+{
+  "name": "desafio-inmobiliaria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Desafío Inmobiliaria - renderizado dinámico con arreglos, objetos, DOM y condicionales.",
+  "scripts": {
+    "test": "node tests/requirements.test.js"
+  }
+}
+

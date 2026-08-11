@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Jeanfranco Fernandez" />
+    <meta
+      name="description"
+      content="Encuentra propiedades en venta y alquiler en los mejores sectores de Chile."
+    />
+    <title>Inmobiliaria Horizonte | Inicio</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/propiedades.js"></script>
+    <script defer src="assets/js/render-propiedades.js"></script>
+    <script defer src="assets/js/index.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navegación principal">
+        <a class="brand" href="index.html" aria-label="Inmobiliaria Horizonte, inicio">
+          <span class="brand__icon" aria-hidden="true">⌂</span>
+          <span>Horizonte</span>
+        </a>
+        <ul class="nav-links">
+          <li><a class="nav-link nav-link--active" href="index.html" aria-current="page">Inicio</a></li>
+          <li><a class="nav-link" href="propiedades_venta.html">En venta</a></li>
+          <li><a class="nav-link" href="propiedades_alquiler.html">En alquiler</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+          <p class="eyebrow">Tu próximo hogar comienza aquí</p>
+          <h1>Encuentra un espacio para vivir tu mejor historia</h1>
+          <p>
+            Propiedades seleccionadas en ubicaciones privilegiadas, con información clara
+            para que puedas decidir con confianza.
+          </p>
+          <a class="button button--light" href="#propiedades-destacadas">Explorar propiedades</a>
+        </div>
+      </section>
+
+      <div id="propiedades-destacadas" class="content-sections container">
+        <section class="properties-section" aria-labelledby="titulo-venta">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow--dark">Oportunidades para invertir</p>
+              <h2 id="titulo-venta">Propiedades en venta</h2>
+            </div>
+            <a class="text-link text-link--desktop" href="propiedades_venta.html">
+              Ver todas <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div id="contenedor-venta" class="property-grid" aria-live="polite"></div>
+          <a class="button button--primary section-button" href="propiedades_venta.html">
+            Ver todas las propiedades en venta
+          </a>
+        </section>
+
+        <section class="properties-section" aria-labelledby="titulo-alquiler">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow--dark">Opciones para comenzar una nueva etapa</p>
+              <h2 id="titulo-alquiler">Propiedades en alquiler</h2>
+            </div>
+            <a class="text-link text-link--desktop" href="propiedades_alquiler.html">
+              Ver todas <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div id="contenedor-alquiler" class="property-grid" aria-live="polite"></div>
+          <a class="button button--primary section-button" href="propiedades_alquiler.html">
+            Ver todas las propiedades en alquiler
+          </a>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <a class="brand brand--footer" href="index.html">
+            <span class="brand__icon" aria-hidden="true">⌂</span>
+            <span>Horizonte</span>
+          </a>
+          <p>Propiedades que conectan con tu forma de vivir.</p>
+        </div>
+        <p>© 2026 Inmobiliaria Horizonte. Proyecto académico.</p>
+      </div>
+    </footer>
+  </body>
+</html>
